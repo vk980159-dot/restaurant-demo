@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Urban Tandoor | Fine Dining & Direct Online Ordering</title>
+    <!-- Google Fonts: Playfair Display (Headings) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo">
+          <i class="fa-solid fa-fire-flame-curved"></i> The Urban
+          <span>Tandoor</span>
+        </a>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#specials">Specials</a>
+          <a href="#menu">Menu</a>
+          <a href="#book-table">Book Table</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-badge" id="cart-count">0</span>
+          </button>
+          <button
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Toggle Menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">Authentic North Indian & Mughlai Kitchen</span>
+        <h1>Crafted with Tradition, Served with Passion.</h1>
+        <p>
+          Experience wood-fired kebabs, slow-cooked curries, and freshly baked
+          artisanal breads. Order directly for zero delivery markup or reserve
+          your table tonight.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore Menu & Order</a>
+          <a href="#book-table" class="btn btn-outline">Reserve a Table</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.9 ★</strong><span>Google Rating (1,200+)</span></div>
+          <div><strong>30 Mins</strong><span>Hot Express Delivery</span></div>
+          <div><strong>100%</strong><span>Freshly Ground Spices</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHEF'S SPECIALS ================= -->
+    <section class="section specials" id="specials">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Must-Try Signatures</span>
+          <h2>Chef's Recommended Specials</h2>
+        </div>
+
+        <div class="specials-grid">
+          <article class="special-card">
+            <div class="special-img">
+              <img
+                src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80"
+                alt="Butter Chicken Royale"
+                loading="lazy"
+              />
+              <span class="tag bestseller">Bestseller</span>
+            </div>
+            <div class="special-info">
+              <div class="dish-title-row">
+                <h3>Butter Chicken Royale</h3>
+                <span class="price">₹420</span>
+              </div>
+              <p>
+                Charcoal-grilled chicken tikka simmered in a velvety tomato,
+                cashew, and fenugreek gravy.
+              </p>
+            </div>
+          </article>
+
+          <article class="special-card">
+            <div class="special-img">
+              <img
+                src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80"
+                alt="Paneer Tikka Angara"
+                loading="lazy"
+              />
+              <span class="tag veg-tag">Pure Veg</span>
+            </div>
+            <div class="special-info">
+              <div class="dish-title-row">
+                <h3>Paneer Tikka Angara</h3>
+                <span class="price">₹340</span>
+              </div>
+              <p>
+                Cottage cheese cubes marinated in hung curd and Kashmiri chili,
+                roasted in clay tandoor.
+              </p>
+            </div>
+          </article>
+
+          <article class="special-card">
+            <div class="special-img">
+              <img
+                src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80"
+                alt="Hyderabadi Dum Biryani"
+                loading="lazy"
+              />
+              <span class="tag bestseller">Chef's Pick</span>
+            </div>
+            <div class="special-info">
+              <div class="dish-title-row">
+                <h3>Royal Saffron Dum Biryani</h3>
+                <span class="price">₹390</span>
+              </div>
+              <p>
+                Aged basmati rice slow-cooked on dum with aromatic spices,
+                caramelized onions, and mint raita.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE MENU SECTION ================= -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">Direct Online Ordering</span>
+          <h2>Our Curated Menu</h2>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="menu-controls">
+          <div class="category-tabs" id="category-tabs">
+            <button class="filter-btn active" data-category="all">
+              All Items
+            </button>
+            <button class="filter-btn" data-category="starters">
+              Starters
+            </button>
+            <button class="filter-btn" data-category="mains">
+              Main Course
+            </button>
+            <button class="filter-btn" data-category="breads">
+              Breads & Rice
+            </button>
+            <button class="filter-btn" data-category="desserts">
+              Desserts & Drinks
+            </button>
+          </div>
+
+          <label class="veg-toggle">
+            <input type="checkbox" id="veg-only-toggle" />
+            <span class="toggle-slider"></span>
+            <span class="toggle-label"
+              ><span class="veg-dot"></span> Veg Only</span
+            >
+          </label>
+        </div>
+
+        <!-- Dynamic Menu Grid (Populated via script.js) -->
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TABLE RESERVATION SECTION ================= -->
+    <section class="section booking-section" id="book-table">
+      <div class="container booking-wrapper">
+        <div class="booking-info">
+          <span class="sub-title">Dine With Us</span>
+          <h2>Reserve Your Table</h2>
+          <p>
+            Planning a family dinner, date night, or corporate gathering? Book
+            your table in 10 seconds with instant confirmation.
+          </p>
+          <ul class="booking-perks">
+            <li>
+              <i class="fa-solid fa-check"></i> Complimentary welcome drink on
+              table bookings
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i> Priority seating with zero
+              waiting time
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i> Custom celebration setup
+              available on request
+            </li>
+          </ul>
+        </div>
+
+        <form class="booking-form" id="booking-form">
+          <div class="form-group">
+            <label for="guest-name">Full Name</label>
+            <input
+              type="text"
+              id="guest-name"
+              placeholder="e.g., Rahul Sharma"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guest-phone">Phone / WhatsApp</label>
+              <input
+                type="tel"
+                id="guest-phone"
+                placeholder="+91 98765 43210"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="guest-count">Guests</label>
+              <select id="guest-count" required>
+                <option value="2 Guests">2 Guests</option>
+                <option value="4 Guests" selected>4 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+                <option value="8+ Guests">8+ Guests (Family/Group)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-date">Date</label>
+              <input type="date" id="booking-date" required />
+            </div>
+            <div class="form-group">
+              <label for="booking-time">Time Slot</label>
+              <select id="booking-time" required>
+                <option value="01:30 PM">01:30 PM (Lunch)</option>
+                <option value="07:30 PM">07:30 PM (Dinner)</option>
+                <option value="08:30 PM" selected>08:30 PM (Dinner)</option>
+                <option value="09:30 PM">09:30 PM (Late Dinner)</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Confirm Table Reservation
+          </button>
+          <div
+            class="booking-confirmation"
+            id="booking-confirmation"
+            hidden
+          ></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER & LOCATION ================= -->
+    <footer class="footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <a href="#home" class="logo">
+            <i class="fa-solid fa-fire-flame-curved"></i> The Urban
+            <span>Tandoor</span>
+          </a>
+          <p class="footer-desc">
+            Serving authentic North Indian flavors crafted from fresh, locally
+            sourced ingredients since 2018.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Opening Hours</h4>
+          <p>Mon – Fri: 12:00 PM – 11:00 PM</p>
+          <p>Sat – Sun: 12:00 PM – 11:30 PM</p>
+          <p class="highlight-text">Happy Hours: 4:00 PM – 7:00 PM</p>
+        </div>
+
+        <div>
+          <h4>Visit Us</h4>
+          <p>
+            <i class="fa-solid fa-location-dot"></i> 24, Main Market Boulevard,
+            Sector 18, New Delhi
+          </p>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-solid fa-envelope"></i> hello@urbantandoor.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © 2026 The Urban Tandoor. All rights reserved. | Demo Website Designed
+          & Developed by <strong>Vivek Kumar</strong>
+        </p>
+      </div>
+    </footer>
+
+    <!-- ================= SLIDE-OUT CART DRAWER ================= -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+      <div class="cart-header">
+        <h3>Your Food Order</h3>
+        <button
+          class="close-cart-btn"
+          id="close-cart-btn"
+          aria-label="Close Cart"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="cart-items" id="cart-items">
+        <!-- Cart items rendered dynamically -->
+      </div>
+
+      <div class="cart-footer" id="cart-footer">
+        <div class="bill-row">
+          <span>Item Total</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="bill-row">
+          <span>GST (5%)</span>
+          <span id="cart-tax">₹0</span>
+        </div>
+        <div class="bill-row total-row">
+          <span>Grand Total</span>
+          <span id="cart-total">₹0</span>
+        </div>
+        <button class="btn btn-whatsapp btn-full" id="whatsapp-order-btn">
+          <i class="fa-brands fa-whatsapp"></i> Order Directly on WhatsApp
+        </button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
